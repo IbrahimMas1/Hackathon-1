@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .q-surface {
+    @apply rounded-3xl border border-black/10 bg-white shadow-sm
+           dark:border-white/10 dark:bg-neutral-900;
+  }
+
+  .q-surface-soft {
+    @apply rounded-2xl border border-black/10 bg-neutral-50
+           dark:border-white/10 dark:bg-neutral-950/40;
+  }
+
+  .q-muted {
+    @apply text-neutral-600 dark:text-neutral-400;
+  }
+
+  .q-muted-2 {
+    @apply text-neutral-500 dark:text-neutral-400;
+  }
+
+  .q-input {
+    @apply w-full rounded-2xl border border-black/10 bg-white px-4 py-3 text-sm outline-none
+           focus:border-black/20
+           dark:border-white/10 dark:bg-neutral-900 dark:text-neutral-100 dark:focus:border-white/20;
+  }
+
+  .q-btn {
+    @apply rounded-full border border-black/10 bg-white px-4 py-2 text-sm font-medium hover:bg-black/5
+           dark:border-white/10 dark:bg-neutral-900 dark:hover:bg-white/10;
+  }
+
+  .q-btn-primary {
+    @apply rounded-full bg-neutral-900 px-4 py-2 text-sm font-medium text-white hover:bg-neutral-800
+           dark:bg-white dark:text-black dark:hover:bg-neutral-200;
+  }
+}
